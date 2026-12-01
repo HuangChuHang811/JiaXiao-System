@@ -102,6 +102,7 @@ https://github.com/laney-2025/campus-secondhand-market
 - [实验5：Docker容器化部署](./reports/黄楚航+24110741010+实验5.docx)
 - [实验6：搭档项目部署](./reports/黄楚航+24110741010+实验6.docx)
 - [实验7：双向部署与加固](./reports/黄楚航+24110741010+实验7.docx)
+- [实验8：GitHub最终提交与课程总结](./reports/黄楚航+24110741010+实验8.docx)
 
 ## 快速开始
 > 最快 5 步跑起来，完整说明见 [DEPLOY.md](DEPLOY.md)
