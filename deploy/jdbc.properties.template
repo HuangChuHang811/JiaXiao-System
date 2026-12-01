@@ -1,0 +1,6 @@
+# 配置文件模板：容器运行时由 deploy/entrypoint.sh 按环境变量生成
+# 本机 Tomcat 部署时，可复制为 src/main/resources/jdbc.properties 后填写实际值
+jdbc.driver=com.mysql.cj.jdbc.Driver
+jdbc.url=jdbc:mysql://${DB_HOST}:${DB_PORT}/${DB_NAME}?useSSL=false&useUnicode=true&characterEncoding=utf8&serverTimezone=Asia/Shanghai&allowPublicKeyRetrieval=true
+jdbc.username=${DB_USER}
+jdbc.password=${DB_PASSWORD}
